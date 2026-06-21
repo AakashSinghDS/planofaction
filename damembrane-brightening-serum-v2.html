@@ -1,0 +1,1783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advanced Brightening Face Serum – DaMembrane</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#bcd4d8;
+  --brand-mid:#7fb8bf;
+  --brand-deep:#3a8a94;
+  --brand-text:#1c464c;
+  --brand-light:#edf6f7;
+  --brand-xlight:#f6fbfc;
+  --ink:#1a1a1a;
+  --ink2:#4a4a4a;
+  --ink3:#888;
+  --surface:#fff;
+  --warm:#f9fafb;
+  --border:#e4ecee;
+  --gold:#c9a05a;
+  --gold-bg:#fdf6e8;
+  --red:#e03e26;
+  --red-bg:#fef2ef;
+  --green:#2a7a50;
+  --green-bg:#edf7f1;
+  --serif:'DM Serif Display',Georgia,serif;
+  --sans:'DM Sans',system-ui,sans-serif;
+  --r1:6px; --r2:12px; --r3:18px; --r4:24px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);background:#fff;font-size:15px;line-height:1.65}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:var(--sans);cursor:pointer}
+
+/* ── ANN BAR ── */
+.ann{background:var(--brand-text);color:#fff;font-size:12.5px;text-align:center;padding:10px 16px;display:flex;justify-content:center;gap:32px;flex-wrap:wrap}
+.ann b{color:var(--brand)}
+.ann-sep{opacity:.4}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:200;background:#fff;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:60px}
+.nav-logo img{height:36px}
+.nav-links{display:flex;gap:24px;font-size:13px;color:var(--ink2)}
+.nav-links a:hover{color:var(--brand-deep)}
+.nav-right{display:flex;align-items:center;gap:14px}
+.nav-cart{background:var(--brand-text);color:#fff;border:none;padding:8px 18px;border-radius:100px;font-size:13px;font-weight:500}
+.nav-cart:hover{background:var(--brand-deep)}
+
+/* ── BREADCRUMB ── */
+.bc{padding:12px 40px;font-size:12px;color:var(--ink3);border-bottom:1px solid var(--border)}
+.bc a{color:var(--ink3)} .bc a:hover{color:var(--brand-deep)} .bc span{margin:0 5px}
+
+/* ══════════════ HERO ══════════════ */
+.hero{display:grid;grid-template-columns:1fr 1fr;max-width:1200px;margin:0 auto;padding:36px 40px 0;gap:48px}
+
+/* Gallery */
+.gal{position:sticky;top:68px;align-self:start}
+.gal-main{border-radius:var(--r3);overflow:hidden;background:var(--brand-xlight);aspect-ratio:1;position:relative}
+.gal-main img{width:100%;height:100%;object-fit:cover}
+.gal-badge{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:11px;font-weight:600;padding:4px 10px;border-radius:100px}
+.gal-new{position:absolute;top:14px;right:14px;background:var(--brand-text);color:#fff;font-size:11px;padding:4px 10px;border-radius:100px}
+.gal-thumbs{display:flex;gap:8px;margin-top:10px}
+.thumb{width:60px;height:60px;border-radius:var(--r1);overflow:hidden;border:2px solid transparent;cursor:pointer;flex-shrink:0}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.active{border-color:var(--brand-deep)}
+.thumb:hover:not(.active){border-color:var(--brand-mid)}
+
+/* Info */
+.info{padding-bottom:40px}
+.rating-row{display:flex;align-items:center;gap:8px;margin-bottom:10px;font-size:13px;color:var(--ink2)}
+.stars{color:var(--gold);font-size:14px}
+.rev-link{color:var(--brand-deep);text-decoration:underline;cursor:pointer}
+.ptitle{font-family:var(--serif);font-size:30px;line-height:1.2;color:var(--brand-text);margin-bottom:6px}
+.ptitle .ptitle-sub{display:block;font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--ink3);margin-top:8px;line-height:1.4}
+.psub{font-size:13px;color:var(--ink3);margin-bottom:6px}
+.badges-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.badge{display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--ink2);background:var(--warm);border:1px solid var(--border);padding:4px 10px;border-radius:100px}
+.badge svg{width:12px;height:12px;color:var(--brand-deep)}
+
+/* Promo code */
+.promo-strip{background:var(--red-bg);border:1px solid #f5c5bb;border-radius:var(--r2);padding:12px 16px;display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.promo-left{flex:1}
+.promo-left p{font-size:13px;color:var(--ink);line-height:1.4}
+.promo-left p b{color:var(--red)}
+.promo-left small{font-size:11px;color:var(--ink3)}
+.promo-code{background:#fff;border:1.5px dashed var(--red);border-radius:var(--r1);padding:5px 14px;font-size:13px;font-weight:600;color:var(--red);white-space:nowrap;cursor:pointer;border-none;display:flex;align-items:center;gap:6px;flex-shrink:0}
+.promo-code:hover{background:var(--red-bg)}
+
+/* Countdown */
+.countdown{background:var(--brand-text);border-radius:var(--r2);padding:11px 16px;display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;color:#fff;font-size:13px}
+.cd-label{opacity:.8}
+.cd-timer{display:flex;align-items:center;gap:6px}
+.cd-block{background:rgba(255,255,255,.15);border-radius:4px;padding:4px 10px;font-size:18px;font-weight:600;min-width:42px;text-align:center;font-variant-numeric:tabular-nums}
+.cd-sep{font-size:18px;opacity:.5}
+
+/* Price */
+.price-row{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.p-now{font-size:28px;font-weight:600}
+.p-was{font-size:16px;color:var(--ink3);text-decoration:line-through}
+.p-save{background:var(--green-bg);color:var(--green);font-size:12px;font-weight:600;padding:3px 8px;border-radius:100px}
+.tax{font-size:12px;color:var(--ink3);margin-bottom:18px}
+
+/* Skin type chips */
+.skin-label{font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);margin-bottom:8px}
+.skin-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.chip{background:var(--brand-light);color:var(--brand-text);font-size:12px;font-weight:500;padding:5px 12px;border-radius:100px;border:1px solid var(--border)}
+
+/* Size */
+.size-opts{display:flex;gap:8px;margin-bottom:20px}
+.sz{border:1.5px solid var(--border);background:#fff;border-radius:var(--r1);padding:8px 18px;font-size:13px;color:var(--ink2);transition:all .15s}
+.sz.active{border-color:var(--brand-deep);background:var(--brand-light);color:var(--brand-text);font-weight:500}
+.sz:hover:not(.active){border-color:var(--brand-mid)}
+
+/* Active offers */
+.offers-box{border:1px solid var(--border);border-radius:var(--r2);overflow:hidden;margin-bottom:20px}
+.offers-head{background:var(--warm);padding:10px 16px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink3);border-bottom:1px solid var(--border)}
+.offers-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.offer-cell{padding:12px 14px;border-right:1px solid var(--border)}
+.offer-cell:last-child{border-right:none}
+.offer-pct{font-size:14px;font-weight:700;color:var(--brand-text);margin-bottom:2px}
+.offer-desc{font-size:11px;color:var(--ink3);line-height:1.4;margin-bottom:6px}
+.offer-code{display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--brand-xlight);border:1px dashed var(--brand-mid);border-radius:4px;padding:4px 8px}
+.offer-code span{font-size:11px;font-weight:600;color:var(--brand-text)}
+.copy-btn{font-size:10px;color:var(--brand-deep);border:none;background:none;cursor:pointer;font-weight:600;white-space:nowrap}
+
+/* Stock */
+.stock{margin-bottom:16px}
+.stock-txt{font-size:12px;color:var(--red);font-weight:500;display:flex;align-items:center;gap:5px;margin-bottom:5px}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--red);animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.stock-track{height:4px;background:var(--border);border-radius:4px;overflow:hidden}
+.stock-fill{height:100%;width:68%;background:linear-gradient(90deg,var(--brand-mid),var(--brand-deep));border-radius:4px}
+
+/* CTAs */
+.cta-row{display:flex;gap:10px;margin-bottom:10px}
+.btn-atc{flex:1;background:var(--brand-text);color:#fff;border:none;border-radius:var(--r2);padding:15px;font-size:15px;font-weight:600;letter-spacing:.01em;transition:background .15s}
+.btn-atc:hover{background:var(--brand-deep)}
+.btn-wish{width:50px;border:1.5px solid var(--border);background:#fff;border-radius:var(--r2);font-size:20px;display:flex;align-items:center;justify-content:center;transition:border-color .15s}
+.btn-wish:hover{border-color:var(--brand-mid)}
+.btn-buy{width:100%;background:var(--brand);color:var(--brand-text);border:none;border-radius:var(--r2);padding:13px;font-size:14px;font-weight:600;transition:background .15s;margin-bottom:18px}
+.btn-buy:hover{background:var(--brand-mid);color:#fff}
+
+/* Trust */
+.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:20px}
+.trust-cell{background:var(--warm);border:1px solid var(--border);border-radius:var(--r1);padding:10px 8px;text-align:center}
+.trust-icon{font-size:17px;margin-bottom:3px}
+.trust-txt{font-size:11px;color:var(--ink3);line-height:1.3}
+
+/* ══════════════ SECTION BASE ══════════════ */
+.section{max-width:1200px;margin:0 auto;padding:60px 40px;border-top:1px solid var(--border)}
+.section.tinted{background:var(--brand-xlight)}
+.section.dark{background:var(--brand-text)}
+.stitle{font-family:var(--serif);font-size:26px;color:var(--brand-text);margin-bottom:8px}
+.dark .stitle{color:#fff}
+.ssub{font-size:14px;color:var(--ink3);max-width:540px;margin-bottom:32px;line-height:1.7}
+.dark .ssub{color:rgba(255,255,255,.6)}
+.cta-jump-wrap{text-align:center;margin-top:36px}
+.cta-jump{display:inline-block;background:var(--brand-text);color:#fff;border:none;border-radius:100px;padding:13px 34px;font-family:var(--sans);font-size:14px;font-weight:600;transition:background .15s}
+.cta-jump:hover{background:var(--brand-deep)}
+.dark .cta-jump{background:#fff;color:var(--brand-text)}
+.dark .cta-jump:hover{background:var(--brand-light)}
+
+/* ══════════════ TABS ══════════════ */
+.tabs-wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.tabs-bar{display:flex;border-bottom:2px solid var(--border);gap:0;overflow-x:auto}
+.tab-btn{padding:14px 32px;border:none;background:none;font-family:var(--sans);font-size:14px;font-weight:500;color:var(--ink3);border-bottom:2px solid transparent;margin-bottom:-2px;white-space:nowrap;transition:color .15s,border-color .15s}
+.tab-btn.on{color:var(--brand-text);border-bottom-color:var(--brand-deep)}
+.tab-btn:hover:not(.on){color:var(--ink)}
+.tab-body{padding:40px 40px 60px;max-width:1200px;margin:0 auto;border-bottom:1px solid var(--border)}
+.tab-panel{display:none}
+.tab-panel.on{display:block}
+
+/* ── Tab 1: Clinical Studies ── */
+.clinical-hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:40px;align-items:start}
+.clinical-text h3{font-family:var(--serif);font-size:22px;color:var(--brand-text);margin-bottom:12px}
+.clinical-text p{font-size:14px;color:var(--ink2);line-height:1.75;margin-bottom:10px}
+.clinical-bullets{list-style:none;display:flex;flex-direction:column;gap:8px}
+.clinical-bullets li{display:flex;align-items:flex-start;gap:10px;font-size:13.5px;color:var(--ink2);line-height:1.5}
+.clinical-bullets li::before{content:'✓';color:var(--brand-deep);font-weight:700;flex-shrink:0;margin-top:1px}
+.clinical-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat-card{background:var(--brand-light);border-radius:var(--r2);padding:20px;text-align:center}
+.stat-num{font-family:var(--serif);font-size:42px;color:var(--brand-deep);line-height:1}
+.stat-label{font-size:12px;color:var(--ink3);margin-top:6px;line-height:1.4}
+
+/* Clinical chart image */
+.clinical-img-wrap{border-radius:var(--r2);overflow:hidden;border:1px solid var(--border)}
+.clinical-img-wrap img{width:100%}
+.chart-note{font-size:11px;color:var(--ink3);margin-top:12px;font-style:italic}
+
+/* Before/After science image */
+.science-img{border-radius:var(--r2);overflow:hidden;margin-top:32px;border:1px solid var(--border)}
+.science-img img{width:100%}
+
+/* ── Tab 2: What makes it unique ── */
+.unique-intro{font-size:14px;color:var(--ink2);line-height:1.75;margin-bottom:28px;max-width:680px}
+.unique-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.unique-card{background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);padding:22px 20px}
+.unique-icon{font-size:24px;margin-bottom:10px}
+.unique-title{font-size:14px;font-weight:600;color:var(--brand-text);margin-bottom:5px}
+.unique-desc{font-size:13px;color:var(--ink3);line-height:1.6}
+.unique-img{border-radius:var(--r2);overflow:hidden;margin-top:28px;border:1px solid var(--border)}
+.unique-img img{width:100%}
+
+/* ── Tab 3: What you'll love ── */
+.love-img{width:100%;border-radius:var(--r2);overflow:hidden;margin-bottom:32px;border:1px solid var(--border)}
+.love-img img{width:100%}
+.love-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.love-item{display:flex;gap:12px;align-items:flex-start;background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);padding:16px}
+.love-check{width:22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.love-item p{font-size:13.5px;color:var(--ink);line-height:1.55}
+.love-item p b{color:var(--brand-text)}
+
+/* ══════════════ KEY INGREDIENTS ══════════════ */
+.ingr-slider{display:flex;gap:16px;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ingr-slider::-webkit-scrollbar{display:none}
+.ingr-card{background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:20px 16px;text-align:center;min-width:180px;flex-shrink:0}
+.ingr-img{width:120px;height:120px;border-radius:var(--r2);overflow:hidden;margin:0 auto 12px;background:var(--brand-xlight)}
+.ingr-img img{width:100%;height:100%;object-fit:cover}
+.ingr-name{font-size:14px;font-weight:600;color:var(--brand-text);margin-bottom:5px}
+.ingr-desc{font-size:12px;color:var(--ink3);line-height:1.55}
+
+.all-ingr-toggle{display:flex;align-items:center;justify-content:space-between;background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);padding:14px 18px;cursor:pointer;margin-top:24px;font-size:14px;font-weight:500;color:var(--ink)}
+.all-ingr-toggle svg{transition:transform .2s;flex-shrink:0}
+.all-ingr-toggle.open svg{transform:rotate(180deg)}
+.ingr-full{display:none;margin-top:12px;background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);padding:16px 18px;font-size:13px;color:var(--ink3);line-height:2}
+.ingr-full b{color:var(--brand-text);font-weight:500}
+
+/* ══════════════ PRODUCT BENEFITS ══════════════ */
+.benefits-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.benefit-item{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;background:var(--warm);border:1px solid var(--border);border-radius:var(--r1)}
+.b-icon{width:28px;height:28px;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0}
+.b-text{font-size:13.5px;color:var(--ink);line-height:1.5}
+
+/* ══════════════ HOW IT WORKS ══════════════ */
+.how-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.how-steps{display:flex;flex-direction:column;gap:0}
+.how-step{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--border)}
+.how-step:last-child{border-bottom:none}
+.step-n{font-family:var(--serif);font-size:40px;color:var(--brand);line-height:1;flex-shrink:0;width:44px}
+.step-c h4{font-size:14.5px;font-weight:600;color:var(--brand-text);margin-bottom:4px}
+.step-c p{font-size:13px;color:var(--ink3);line-height:1.65}
+.how-sidebar{display:flex;flex-direction:column;gap:10px}
+.mech-card{background:var(--brand-light);border-radius:var(--r2);padding:16px 18px}
+.mech-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--brand-deep);margin-bottom:4px}
+.mech-desc{font-size:13px;color:var(--ink2);line-height:1.55}
+
+/* ══════════════ KEY BENEFITS ══════════════ */
+.keybene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kb-card{background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:20px}
+.kb-icon{font-size:24px;margin-bottom:10px}
+.kb-title{font-size:14px;font-weight:600;color:var(--brand-text);margin-bottom:5px}
+.kb-desc{font-size:12.5px;color:var(--ink3);line-height:1.6}
+
+/* ══════════════ HOW TO USE ══════════════ */
+.use-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.use-step{text-align:center;padding:24px 12px;background:var(--warm);position:relative}
+.use-step::after{content:'→';position:absolute;right:-10px;top:50%;transform:translateY(-50%);color:var(--ink3);font-size:18px;z-index:1}
+.use-step:last-child::after{display:none}
+.use-step:first-child{border-radius:var(--r2) 0 0 var(--r2)}
+.use-step:last-child{border-radius:0 var(--r2) var(--r2) 0}
+.use-num{width:30px;height:30px;border-radius:50%;background:var(--brand-text);color:#fff;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;margin:0 auto 10px}
+.use-icon{font-size:26px;margin-bottom:8px}
+.use-step h4{font-size:13px;font-weight:600;color:var(--brand-text);margin-bottom:3px}
+.use-step p{font-size:11px;color:var(--ink3);line-height:1.5}
+.use-note{margin-top:18px;background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:14px 18px;font-size:13px;color:var(--ink3);border-left:3px solid var(--brand-mid)}
+
+/* ══════════════ DA MEMBRANE CODE ══════════════ */
+.code-img{width:100%;max-width:800px;margin:0 auto;display:block;border-radius:var(--r2);overflow:hidden}
+.code-img img{width:100%}
+.code-pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:32px}
+.pillar{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:var(--r2);padding:22px 18px;text-align:center}
+.pillar-icon{font-size:26px;margin-bottom:10px}
+.pillar-title{font-size:14px;font-weight:600;color:#fff;margin-bottom:5px}
+.pillar-desc{font-size:12px;color:rgba(255,255,255,.6);line-height:1.55}
+
+/* ══════════════ ROUTINE (dyou style) ══════════════ */
+.routine-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.routine-step-lbl{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--brand-deep);margin-bottom:6px}
+.routine-card{background:var(--warm);border:1px solid var(--border);border-radius:var(--r3);padding:18px 14px;text-align:center;transition:box-shadow .2s}
+.routine-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.routine-card.current{border-color:var(--brand-deep);background:var(--brand-light)}
+.routine-card-img{width:70px;height:105px;border-radius:16px;margin:0 auto 10px;background:var(--brand-light);display:flex;align-items:center;justify-content:center;font-size:30px}
+.routine-card.current .routine-card-img{background:var(--brand)}
+.routine-card-name{font-size:12.5px;font-weight:600;color:var(--brand-text);margin-bottom:2px}
+.routine-card-sub{font-size:11px;color:var(--ink3);margin-bottom:8px;line-height:1.4}
+.routine-price{font-size:13px;font-weight:600;color:var(--ink)}
+.btn-r{width:100%;margin-top:8px;padding:7px;border:1.5px solid var(--brand-text);border-radius:5px;background:transparent;color:var(--brand-text);font-family:var(--sans);font-size:12px;font-weight:500;transition:all .15s}
+.btn-r:hover{background:var(--brand-text);color:#fff}
+.routine-card.current .btn-r{background:var(--brand-text);color:#fff;cursor:default}
+
+/* ══════════════ COMBO (Bellavita style) ══════════════ */
+.bundle-box{background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);padding:20px;margin-bottom:24px}
+.bundle-pop-tag{display:inline-block;background:var(--brand-text);color:#fff;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:4px 10px;border-radius:100px;margin-bottom:12px}
+.bundle-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.bundle-htitle{font-size:14px;font-weight:600;color:var(--ink)}
+.bundle-badge{background:var(--gold-bg);color:#7a5c1e;font-size:11px;font-weight:600;padding:3px 10px;border-radius:100px}
+.bundle-items{display:flex;gap:8px;align-items:center;margin-bottom:14px}
+.bundle-item{flex:1;background:#fff;border:1.5px solid var(--border);border-radius:var(--r1);padding:10px 8px;text-align:center;cursor:pointer;position:relative;transition:border-color .15s}
+.bundle-item.sel{border-color:var(--brand-deep)}
+.bundle-check{position:absolute;top:-6px;right:-6px;width:16px;height:16px;border-radius:50%;background:var(--brand-deep);color:#fff;font-size:9px;display:flex;align-items:center;justify-content:center}
+.bundle-icon{font-size:22px}
+.bundle-iname{font-size:11px;color:var(--ink3);margin-top:3px}
+.bundle-iprice{font-size:12px;font-weight:600;color:var(--ink);margin-top:1px}
+.bundle-plus{color:var(--ink3);font-size:18px}
+.bundle-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--border);padding-top:12px}
+.bundle-total-p{font-size:15px;font-weight:600;color:var(--brand-text)}
+.bundle-total-was{font-size:12px;color:var(--ink3);text-decoration:line-through;margin-left:6px}
+.bundle-atc{background:var(--brand-text);color:#fff;border:none;border-radius:var(--r1);padding:9px 20px;font-family:var(--sans);font-size:13px;font-weight:600}
+.bundle-atc:hover{background:var(--brand-deep)}
+
+/* ══════════════ PRODUCTS (You may also like) ══════════════ */
+.products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prod-card{background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);overflow:hidden;transition:box-shadow .2s}
+.prod-card:hover{box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.prod-img-wrap{aspect-ratio:1;overflow:hidden;background:var(--brand-xlight);position:relative}
+.prod-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.prod-card:hover .prod-img-wrap img{transform:scale(1.04)}
+.prod-badge{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-size:10px;font-weight:600;padding:3px 8px;border-radius:100px}
+.prod-body{padding:14px}
+.prod-tag{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--brand-deep);margin-bottom:3px}
+.prod-name{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:5px;line-height:1.4}
+.prod-rating{font-size:11px;color:var(--ink3);margin-bottom:7px}
+.prod-price-row{display:flex;align-items:baseline;gap:6px}
+.prod-price-row .now{font-size:14px;font-weight:600}
+.prod-price-row .was{font-size:11px;color:var(--ink3);text-decoration:line-through}
+.prod-price-row .off{font-size:11px;color:var(--green);font-weight:600}
+
+/* ══════════════ REVIEWS ══════════════ */
+.reviews-top{display:flex;align-items:center;gap:40px;margin-bottom:32px}
+.score{text-align:center;flex-shrink:0}
+.score-big{font-family:var(--serif);font-size:54px;color:var(--brand-text);line-height:1}
+.score-stars{font-size:18px;color:var(--gold);margin:4px 0}
+.score-count{font-size:12px;color:var(--ink3)}
+.bars{flex:1}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.bar-lbl{font-size:12px;color:var(--ink3);width:32px;text-align:right}
+.bar-track{flex:1;height:6px;background:var(--border);border-radius:6px;overflow:hidden}
+.bar-fill{height:100%;border-radius:6px;background:var(--gold)}
+.bar-cnt{font-size:12px;color:var(--ink3);width:22px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rev-card{background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);padding:18px}
+.rev-stars{color:var(--gold);font-size:12px;margin-bottom:8px}
+.rev-title{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:5px}
+.rev-text{font-size:13px;color:var(--ink3);line-height:1.6}
+.rev-footer{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
+.rev-avatar{width:28px;height:28px;border-radius:50%;background:var(--brand-light);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;color:var(--brand-text)}
+.rev-name{font-size:12px;color:var(--ink3)}
+.rev-verified{font-size:10px;color:var(--green)}
+
+/* ══════════════ FAQ ══════════════ */
+.faq-wrap{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;background:none;border:none;display:flex;justify-content:space-between;align-items:center;padding:18px 0;text-align:left;font-family:var(--sans);font-size:14.5px;font-weight:500;color:var(--ink);cursor:pointer}
+.faq-q:hover{color:var(--brand-text)}
+.faq-icon{font-size:18px;color:var(--ink3);transition:transform .2s;flex-shrink:0;margin-left:14px}
+.faq-a{display:none;padding:0 0 18px;font-size:13.5px;color:var(--ink3);line-height:1.75}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+
+/* ══════════════ STICKY ATC ══════════════ */
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--border);box-shadow:0 -4px 20px rgba(0,0,0,.08);padding:12px 40px;display:flex;align-items:center;justify-content:space-between;z-index:300;transform:translateY(100%);transition:transform .3s}
+.sticky.show{transform:translateY(0)}
+.sticky-prod{display:flex;align-items:center;gap:14px}
+.sticky-img{width:44px;height:44px;border-radius:var(--r1);background:var(--brand-xlight);overflow:hidden}
+.sticky-img img{width:100%;height:100%;object-fit:cover}
+.sticky-name{font-size:14px;font-weight:600;color:var(--ink)}
+.sticky-price{font-size:13px;color:var(--ink3)}
+.sticky-btn{background:var(--brand-text);color:#fff;border:none;border-radius:var(--r2);padding:12px 28px;font-family:var(--sans);font-size:14px;font-weight:600}
+.sticky-btn:hover{background:var(--brand-deep)}
+
+/* ══════════════ FOOTER STRIP ══════════════ */
+.footer-strip{background:var(--warm);border-top:1px solid var(--border);padding:20px 40px;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}
+.fs-item{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:var(--ink3)}
+.fs-icon{font-size:20px;color:var(--brand-deep)}
+
+/* ══════════════════════════════════════════════════════════
+   BEST SELLING COMBOS — Bellavita-style swipeable carousel
+   ══════════════════════════════════════════════════════════ */
+.combos-section{background:var(--brand-xlight)}
+.combo-viewport{position:relative}
+.combo-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.combo-track::-webkit-scrollbar{display:none}
+.combo-card{scroll-snap-align:start;flex:0 0 332px;background:#fff;border:1px solid var(--border);border-radius:var(--r3);padding:20px;display:flex;flex-direction:column;transition:box-shadow .2s}
+.combo-card:hover{box-shadow:0 8px 24px rgba(28,70,76,.08)}
+.combo-badge-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:8px}
+.combo-tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--brand-deep)}
+.combo-save-badge{background:var(--green-bg);color:var(--green);font-size:11px;font-weight:700;padding:3px 10px;border-radius:100px;white-space:nowrap}
+.combo-products{display:flex;flex-direction:column}
+.combo-product-row{display:flex;align-items:center;gap:12px;padding:9px 0}
+.combo-product-row+.combo-product-row{border-top:1px dashed var(--border)}
+.combo-pimg{width:50px;height:50px;border-radius:9px;overflow:hidden;background:var(--brand-light);flex-shrink:0;border:1px solid var(--border)}
+.combo-pimg img{width:100%;height:100%;object-fit:cover}
+.combo-pname{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.combo-psub{font-size:10.5px;color:var(--ink3);margin-top:2px}
+.combo-pprice{margin-left:auto;text-align:right;flex-shrink:0}
+.combo-pprice .now{font-size:12.5px;font-weight:600;color:var(--ink)}
+.combo-pprice .was{display:block;font-size:10.5px;color:var(--ink3);text-decoration:line-through}
+.combo-foot{margin-top:14px;padding-top:14px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.combo-total{line-height:1.2}
+.combo-total-now{font-size:19px;font-weight:700;color:var(--brand-text)}
+.combo-total-was{font-size:11.5px;color:var(--ink3);text-decoration:line-through;margin-left:6px}
+.combo-extra{display:block;font-size:11px;color:var(--green);font-weight:500;margin-top:2px}
+.combo-atc{background:var(--brand-text);color:#fff;border:none;border-radius:var(--r2);padding:11px 18px;font-family:var(--sans);font-size:12.5px;font-weight:600;white-space:nowrap;transition:background .15s}
+.combo-atc:hover{background:var(--brand-deep)}
+.combo-atc.added{background:var(--green)}
+.combo-dots{display:flex;justify-content:center;gap:6px;margin-top:4px}
+.combo-dot{width:6px;height:6px;border-radius:50%;background:var(--border);cursor:pointer;border:none;padding:0;transition:all .2s}
+.combo-dot.active{background:var(--brand-deep);width:18px;border-radius:4px}
+.combo-arrow{position:absolute;top:42%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.1);z-index:5}
+.combo-arrow:hover{border-color:var(--brand-mid)}
+.combo-arrow.prev{left:-18px}
+.combo-arrow.next{right:-18px}
+.combo-arrow svg{width:16px;height:16px;color:var(--brand-text)}
+
+/* ══════════════════════════════════════════════════════════
+   FUD REDUCTION STRIP + MINI SOCIAL PROOF + BUY-BOX ACCORDION
+   ══════════════════════════════════════════════════════════ */
+.fud-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:16px;padding-top:16px;border-top:1px solid var(--border);text-align:center}
+.fud-item{font-size:10.5px;color:var(--ink3);line-height:1.35}
+.fud-icon{display:block;font-size:18px;margin-bottom:4px}
+.mini-proof{display:flex;align-items:flex-start;gap:8px;background:var(--brand-xlight);border:1px solid var(--border);border-radius:var(--r1);padding:10px 12px;margin-top:12px}
+.mini-proof-stars{color:var(--gold);font-size:12px;flex-shrink:0}
+.mini-proof-text{font-size:12px;color:var(--ink2);line-height:1.5}
+.bb-acc{margin-top:14px;border:1px solid var(--border);border-radius:var(--r2);overflow:hidden}
+.bb-acc-item{border-bottom:1px solid var(--border)}
+.bb-acc-item:last-child{border-bottom:none}
+.bb-acc-q{width:100%;background:none;border:none;display:flex;justify-content:space-between;align-items:center;padding:13px 14px;text-align:left;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--ink);cursor:pointer}
+.bb-acc-q:hover{color:var(--brand-text)}
+.bb-acc-icon{font-size:16px;color:var(--ink3);transition:transform .2s;flex-shrink:0;margin-left:12px}
+.bb-acc-a{display:none;padding:0 14px 14px;font-size:12.5px;color:var(--ink3);line-height:1.65}
+.bb-acc-a a{color:var(--brand-deep);text-decoration:underline}
+.bb-acc-item.open .bb-acc-a{display:block}
+.bb-acc-item.open .bb-acc-icon{transform:rotate(45deg)}
+
+/* ══════════════════════════════════════════════════════════
+   QUICK-ADD ROUTINE WIDGET (MyDuty-style, sits under main CTA)
+   ══════════════════════════════════════════════════════════ */
+.qr-widget{margin-top:18px;padding-top:18px;border-top:1px solid var(--border)}
+.qr-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--ink3);margin-bottom:10px}
+.qr-list{display:flex;flex-direction:column;gap:8px}
+.qr-item{display:flex;align-items:center;gap:12px;background:var(--warm);border:1px solid var(--border);border-radius:var(--r2);padding:8px 10px 8px 8px}
+.qr-img{width:42px;height:42px;border-radius:8px;overflow:hidden;background:#fff;flex-shrink:0;border:1px solid var(--border)}
+.qr-img img{width:100%;height:100%;object-fit:cover}
+.qr-name{font-size:12.5px;font-weight:600;color:var(--ink);line-height:1.3}
+.qr-sub{font-size:10.5px;color:var(--ink3);margin-top:1px}
+.qr-price{font-size:12px;font-weight:600;color:var(--ink);margin-left:auto;white-space:nowrap;padding-right:2px}
+.qr-add{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--brand-text);background:#fff;color:var(--brand-text);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:17px;line-height:1;transition:all .15s}
+.qr-add:hover{background:var(--brand-text);color:#fff}
+.qr-add.added{background:var(--green);border-color:var(--green);color:#fff;font-size:12px}
+
+/* Routine section (deep) — real product photo version */
+.routine-card-photo{width:100%;aspect-ratio:1;border-radius:14px;margin:0 auto 10px;overflow:hidden;background:#fff;border:1px solid var(--border)}
+.routine-card-photo img{width:100%;height:100%;object-fit:cover}
+.routine-grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+/* ══════════════════════════════════════════════════════════
+   CLINICAL CHARTS — desktop grid+lightbox / mobile carousel
+   ══════════════════════════════════════════════════════════ */
+.chart-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.chart-card{background:#fff;border:1px solid var(--border);border-radius:var(--r2);overflow:hidden;cursor:zoom-in;position:relative;transition:box-shadow .2s,border-color .2s}
+.chart-card:hover{box-shadow:0 8px 22px rgba(28,70,76,.1);border-color:var(--brand-mid)}
+.chart-card-img{aspect-ratio:4/3;background:var(--brand-xlight);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:14px}
+.chart-card-img svg{width:100%;height:100%}
+.chart-zoom-hint{position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;color:var(--brand-text);opacity:0;transition:opacity .15s;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.chart-card:hover .chart-zoom-hint{opacity:1}
+.chart-zoom-hint svg{width:13px;height:13px}
+.chart-card-cap{padding:11px 13px;font-size:12px;font-weight:500;color:var(--ink);line-height:1.4;border-top:1px solid var(--border)}
+.chart-carousel{display:none}
+.chart-track-dots{display:none}
+.chart-lightbox{position:fixed;inset:0;background:rgba(15,35,38,.92);z-index:1000;display:none;align-items:center;justify-content:center;padding:30px}
+.chart-lightbox.show{display:flex}
+.chart-lightbox-inner{max-width:740px;width:100%;background:#fff;border-radius:var(--r2);overflow:hidden;position:relative}
+.chart-lightbox-img{background:var(--brand-xlight);padding:28px}
+.chart-lightbox-img svg{width:100%;height:auto;max-height:56vh}
+.chart-lightbox-cap{padding:16px 24px;font-size:13.5px;color:var(--ink2);border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.chart-lightbox-count{font-size:11px;color:var(--ink3);white-space:nowrap}
+.chart-lightbox-close{position:fixed;top:24px;right:28px;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.12);border:none;color:#fff;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:1001}
+.chart-lightbox-close:hover{background:rgba(255,255,255,.22)}
+.chart-lightbox-nav{position:fixed;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.12);border:none;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:1001}
+.chart-lightbox-nav:hover{background:rgba(255,255,255,.22)}
+.chart-lightbox-nav.prevb{left:24px}
+.chart-lightbox-nav.nextb{right:24px}
+.chart-lightbox-nav svg{width:18px;height:18px}
+.chart-source-note{font-size:11px;color:var(--ink3);font-style:italic;margin-top:14px}
+
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE — tablet & mobile
+   ══════════════════════════════════════════════════════════ */
+@media(max-width:860px){
+  .ann{gap:16px;font-size:11.5px;padding:9px 14px}
+  .nav{padding:0 18px;height:54px}
+  .nav-links{display:none}
+  .nav-cart{padding:7px 14px;font-size:12px}
+  .bc{padding:9px 18px;font-size:11px}
+  .hero{grid-template-columns:1fr;padding:18px 18px 0;gap:22px}
+  .gal{position:static}
+  .gal-main{aspect-ratio:1.05}
+  .ptitle{font-size:23px}
+  .price-row{flex-wrap:wrap}
+  .p-now{font-size:25px}
+  .promo-strip{flex-direction:column;align-items:flex-start;gap:10px}
+  .offers-grid{grid-template-columns:1fr}
+  .offer-cell{border-right:none;border-bottom:1px solid var(--border)}
+  .offer-cell:last-child{border-bottom:none}
+  .bundle-items{flex-wrap:wrap}
+  .bundle-item{flex:1 1 28%}
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  .section{padding:42px 18px}
+  .stitle{font-size:21px}
+  .tabs-wrap{padding:0 18px}
+  .tabs-bar{justify-content:flex-start}
+  .tab-btn{padding:13px 18px;font-size:13px}
+  .tab-body{padding:26px 18px 44px}
+  .clinical-hero{grid-template-columns:1fr;gap:24px}
+  .clinical-stats{grid-template-columns:1fr 1fr}
+  .unique-grid,.love-grid,.benefits-grid{grid-template-columns:1fr}
+  .how-grid{grid-template-columns:1fr;gap:26px}
+  .keybene-grid{grid-template-columns:1fr 1fr}
+  .use-steps{grid-template-columns:1fr 1fr;gap:10px}
+  .use-step{border-radius:var(--r2)!important}
+  .use-step::after{display:none}
+  .code-pillars{grid-template-columns:1fr 1fr}
+  .routine-grid,.routine-grid-3{grid-template-columns:1fr 1fr;gap:10px}
+  .products-grid{grid-template-columns:1fr 1fr}
+  .reviews-top{flex-direction:column;align-items:flex-start;gap:18px}
+  .reviews-grid{grid-template-columns:1fr}
+  .footer-strip{grid-template-columns:1fr 1fr;padding:20px 18px}
+  .faq-wrap{padding:0}
+  .sticky{padding:10px 16px}
+  .sticky-name{font-size:13px}
+  /* combos */
+  .combo-card{flex-basis:80%}
+  .combo-arrow{display:none}
+  /* charts: swap grid for swipe carousel */
+  .chart-grid{display:none}
+  .chart-carousel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 6px;margin:0 -18px;-webkit-overflow-scrolling:touch}
+  .chart-carousel::-webkit-scrollbar{display:none}
+  .chart-carousel .chart-card{flex:0 0 76%;scroll-snap-align:center}
+  .chart-track-dots{display:flex;justify-content:center;gap:6px;margin-top:14px}
+  .chart-lightbox-nav{width:40px;height:40px}
+  .chart-lightbox-close{top:16px;right:16px}
+  .chart-lightbox-nav.prevb{left:10px}
+  .chart-lightbox-nav.nextb{right:10px}
+}
+@media(max-width:480px){
+  .ann{flex-direction:column;gap:3px}
+  .ann-sep{display:none}
+  .keybene-grid,.use-steps,.code-pillars,.products-grid,.footer-strip{grid-template-columns:1fr}
+  .routine-grid,.routine-grid-3{grid-template-columns:1fr 1fr}
+  .qr-price{display:none}
+  .combo-card{flex-basis:88%;padding:16px}
+  .ptitle{font-size:20px}
+  .stitle{font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<!-- Announcement bar -->
+<div class="ann">
+  <span>🚚 FREE SHIPPING on all orders over <b>Rs 1000</b></span>
+  <span class="ann-sep">|</span>
+  <span>20% OFF your first order | Use code: <b>NEW20</b></span>
+  <span class="ann-sep">|</span>
+  <span>Flat <b>Rs 30 OFF</b> on UPI Payments</span>
+</div>
+
+<!-- Nav -->
+<nav class="nav">
+  <div class="nav-logo">
+    <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/logo.webp?height=58&v=1780293400" alt="DaMembrane">
+  </div>
+  <div class="nav-links">
+    <a href="#">All Products</a>
+    <a href="#">Skincare ▾</a>
+    <a href="#">About</a>
+    <a href="#">Blogs</a>
+    <a href="#">Contact</a>
+  </div>
+  <div class="nav-right">
+    <button class="nav-cart">🛒 Cart (0)</button>
+  </div>
+</nav>
+
+<!-- Breadcrumb -->
+<div class="bc">
+  <a href="#">Home</a><span>›</span>
+  <a href="#">Skincare</a><span>›</span>
+  Advanced Brightening Face Serum
+</div>
+
+<!-- ══════════ HERO ══════════ -->
+<div class="hero">
+
+  <!-- Gallery -->
+  <div class="gal">
+    <div class="gal-main" id="mainImg">
+      <div class="gal-badge">NEW LAUNCH</div>
+      <img id="mainPhoto" src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=800" alt="Advanced Brightening Face Serum">
+    </div>
+    <div class="gal-thumbs">
+      <div class="thumb active" onclick="setImg(this,'https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=416')">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=416" alt="">
+      </div>
+      <div class="thumb" onclick="setImg(this,'https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_2_764f1d9e-ea8a-493e-9b39-87fd0af06f5a.webp?v=1781770633&width=416')">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_2_764f1d9e-ea8a-493e-9b39-87fd0af06f5a.webp?v=1781770633&width=416" alt="">
+      </div>
+      <div class="thumb" onclick="setImg(this,'https://mkwcxy-wh.myshopify.com/cdn/shop/files/Da_Membrane_Advanced_Brightening_Face_Serum_Benefits.webp?v=1781769442&width=416')">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Da_Membrane_Advanced_Brightening_Face_Serum_Benefits.webp?v=1781769442&width=416" alt="">
+      </div>
+      <div class="thumb" onclick="setImg(this,'https://mkwcxy-wh.myshopify.com/cdn/shop/files/Key_Ingredients_used_in_Our_Brightening_Face_Serum.webp?v=1781769442&width=416')">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Key_Ingredients_used_in_Our_Brightening_Face_Serum.webp?v=1781769442&width=416" alt="">
+      </div>
+      <div class="thumb" onclick="setImg(this,'https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_yvwk8ayvwk8ayvwk.png?v=1780637645&width=416')">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_yvwk8ayvwk8ayvwk.png?v=1780637645&width=416" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- Info -->
+  <div class="info" id="buy-box">
+    <div class="rating-row">
+      <span class="stars">★★★★★</span>
+      <span>4.8</span>
+      <a href="#reviews" class="rev-link">180 Verified Reviews</a>
+    </div>
+    <h1 class="ptitle">Visibly Fade Dark Spots &amp; Pigmentation in 2 Weeks<span class="ptitle-sub">Advanced Brightening Serum with Illuminyl™ 388 &amp; 4% Niacinamide</span></h1>
+    <p class="psub">Targets Pigmentation, Acne Marks &amp; Uneven Skin Tone | Support skin barrier health</p>
+    <div class="badges-row">
+      <span class="badge">✓ Fragrance Free</span>
+      <span class="badge">✓ Non-comedogenic</span>
+      <span class="badge">✓ Essential Oil Free</span>
+      <span class="badge">⚗ pH 5.0–6.0</span>
+    </div>
+
+    <!-- Promo code (Pilgrim-style) -->
+    <div class="promo-strip">
+      <div class="promo-left">
+        <p>First order? Save extra <b>20% instantly</b> at checkout</p>
+        <small>Click to copy code · Works on all products</small>
+      </div>
+      <button class="promo-code" onclick="this.textContent='✓ Copied!';setTimeout(()=>this.textContent='NEW20 📋',1800)">NEW20 📋</button>
+    </div>
+
+    <!-- Countdown -->
+    <div class="countdown">
+      <span class="cd-label">⚡ Offer ends in:</span>
+      <div class="cd-timer">
+        <div class="cd-block" id="cdh">07</div>
+        <span class="cd-sep">:</span>
+        <div class="cd-block" id="cdm">29</div>
+        <span class="cd-sep">:</span>
+        <div class="cd-block" id="cds">44</div>
+      </div>
+    </div>
+
+    <!-- Price -->
+    <div class="price-row">
+      <span class="p-was">Rs. 999</span>
+      <span class="p-now">Rs. 399</span>
+      <span class="p-save">You Save Rs. 600 (60%)</span>
+    </div>
+    <p class="tax">MRP incl. of all taxes · Free shipping on this order</p>
+
+    <!-- Size -->
+    <div class="skin-label">1. Choose Size</div>
+    <div class="size-opts">
+      <button class="sz active">30 ml</button>
+      <button class="sz">50 ml</button>
+      <button class="sz">100 ml — Best Value</button>
+    </div>
+
+    <!-- Skin suitability -->
+    <div class="skin-label">Suitable for — All Skin Types</div>
+    <div class="skin-chips" style="margin-bottom:20px">
+      <span class="chip">Pigmentation</span>
+      <span class="chip">Dark Spots</span>
+      <span class="chip">Dullness</span>
+      <span class="chip">Acne Marks</span>
+      <span class="chip">18+ Years</span>
+    </div>
+
+    <!-- Active Offers -->
+    <div class="offers-box">
+      <div class="offers-head">Active Offers — Apply at Checkout</div>
+      <div class="offers-grid">
+        <div class="offer-cell">
+          <div class="offer-pct">FLAT 20% OFF</div>
+          <div class="offer-desc">On orders above ₹1999</div>
+          <div class="offer-code">
+            <span>FLAT20DM1999</span>
+            <button class="copy-btn" onclick="copyCode(this,'FLAT20DM1999')">Copy</button>
+          </div>
+        </div>
+        <div class="offer-cell">
+          <div class="offer-pct">Buy @ ₹699</div>
+          <div class="offer-desc">Get ₹100 off on purchases above ₹699</div>
+          <div class="offer-code">
+            <span>DM100OFF699</span>
+            <button class="copy-btn" onclick="copyCode(this,'DM100OFF699')">Copy</button>
+          </div>
+        </div>
+        <div class="offer-cell">
+          <div class="offer-pct">Buy 1 Get 1</div>
+          <div class="offer-desc">Add 2 items, get 1 free automatically</div>
+          <div class="offer-code">
+            <span>B1G1DM2025</span>
+            <button class="copy-btn" onclick="copyCode(this,'B1G1DM2025')">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Combo bundle (Bellavita-style) -->
+    <div class="bundle-box">
+      <div class="bundle-pop-tag">⭐ Most Popular Combo</div>
+      <div class="bundle-head">
+        <div class="bundle-htitle">🛍️ Frequently Bought Together</div>
+        <div class="bundle-badge">Bundle saves ₹200</div>
+      </div>
+      <div class="bundle-items">
+        <div class="bundle-item sel">
+          <div class="bundle-check">✓</div>
+          <div class="bundle-icon">✨</div>
+          <div class="bundle-iname">Brightening Serum</div>
+          <div class="bundle-iprice">₹399</div>
+        </div>
+        <div class="bundle-plus">+</div>
+        <div class="bundle-item sel">
+          <div class="bundle-check">✓</div>
+          <div class="bundle-icon">🧴</div>
+          <div class="bundle-iname">Niacinamide Toner</div>
+          <div class="bundle-iprice">₹549</div>
+        </div>
+        <div class="bundle-plus">+</div>
+        <div class="bundle-item sel">
+          <div class="bundle-check">✓</div>
+          <div class="bundle-icon">☀️</div>
+          <div class="bundle-iname">SPF 50 Sunscreen</div>
+          <div class="bundle-iprice">₹499</div>
+        </div>
+      </div>
+      <div class="bundle-foot">
+        <div>
+          <span style="font-size:12px;color:var(--ink3)">Bundle: </span>
+          <span class="bundle-total-p">₹1,247</span>
+          <span class="bundle-total-was">₹1,447</span>
+        </div>
+        <button class="bundle-atc">Add All 3</button>
+      </div>
+    </div>
+
+    <!-- Stock urgency -->
+    <div class="stock">
+      <div class="stock-txt"><div class="dot"></div>Hurry, only 10 items left in stock!</div>
+      <div class="stock-track"><div class="stock-fill"></div></div>
+    </div>
+
+    <!-- CTAs -->
+    <div class="cta-row">
+      <button class="btn-atc">Add to Cart</button>
+      <button class="btn-wish">♡</button>
+    </div>
+    <button class="btn-buy">Buy Now — Pay on Delivery Available</button>
+
+    <!-- FUD reduction strip (Return / Shipping / Guarantee) -->
+    <div class="fud-strip">
+      <div class="fud-item"><span class="fud-icon">↩️</span>Easy 30-Day Returns</div>
+      <div class="fud-item"><span class="fud-icon">🚚</span>Free Shipping ₹1000+</div>
+      <div class="fud-item"><span class="fud-icon">🛡️</span>Money-Back Guarantee</div>
+    </div>
+
+    <!-- Mini social proof, right next to the buy decision -->
+    <div class="mini-proof">
+      <span class="mini-proof-stars">★★★★★</span>
+      <span class="mini-proof-text">"Pigmentation visibly lighter in 3 weeks" — Shreya K., Verified Buyer</span>
+    </div>
+
+    <!-- Buy-box accordion: most important info first, open by default -->
+    <div class="bb-acc">
+      <div class="bb-acc-item open">
+        <button class="bb-acc-q" onclick="bbacc(this)">Product Details <span class="bb-acc-icon">+</span></button>
+        <div class="bb-acc-a">Formulated with Illuminyl™ 388, 4% Niacinamide, Allantoin, D-Panthenol, Dipotassium Glycyrrhizinate, and Betaine. Fragrance-free, non-comedogenic, pH 5.0–6.0. <a href="#ingredients">See the full ingredient list ↓</a></div>
+      </div>
+      <div class="bb-acc-item">
+        <button class="bb-acc-q" onclick="bbacc(this)">How It Works <span class="bb-acc-icon">+</span></button>
+        <div class="bb-acc-a">A multi-pathway brightening system: Illuminyl™ 388 targets pigmentation at the source, Niacinamide supports your barrier and texture, and Panthenol, Allantoin &amp; Betaine keep skin hydrated throughout. <a href="#how-it-works">Read the full breakdown ↓</a></div>
+      </div>
+      <div class="bb-acc-item">
+        <button class="bb-acc-q" onclick="bbacc(this)">Shipping &amp; Returns <span class="bb-acc-icon">+</span></button>
+        <div class="bb-acc-a">Free shipping on orders above ₹1000, dispatched within 24–48 hours. Not happy with your results? Return within 30 days of delivery for a full refund — no questions asked.</div>
+      </div>
+      <div class="bb-acc-item">
+        <button class="bb-acc-q" onclick="bbacc(this)">FAQs <span class="bb-acc-icon">+</span></button>
+        <div class="bb-acc-a">Wondering about skin-type fit, pregnancy safety, or how soon you'll see results? <a href="#faq">Browse all FAQs ↓</a></div>
+      </div>
+    </div>
+
+    <!-- Quick-add: Complete the Routine (MyDuty-style) -->
+    <div class="qr-widget">
+      <div class="qr-label">Complete the Routine</div>
+      <div class="qr-list">
+        <div class="qr-item">
+          <div class="qr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/AntiAcneCleanserImage2.webp?v=1781777336&width=120" alt="Anti Acne Cleanser"></div>
+          <div>
+            <div class="qr-name">Anti-Acne Cleanser</div>
+            <div class="qr-sub">Step 1 · Cleanse</div>
+          </div>
+          <div class="qr-price">₹499</div>
+          <button class="qr-add" onclick="qrAdd(this)" aria-label="Add Anti-Acne Cleanser to cart">+</button>
+        </div>
+        <div class="qr-item">
+          <div class="qr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_jjpmdujjpmdujjpm.webp?v=1781787026&width=120" alt="De-Tan Face Scrub"></div>
+          <div>
+            <div class="qr-name">Hydrating De-Tan Scrub</div>
+            <div class="qr-sub">Step 3 · Exfoliate, 2×/week</div>
+          </div>
+          <div class="qr-price">₹799</div>
+          <button class="qr-add" onclick="qrAdd(this)" aria-label="Add De-Tan Scrub to cart">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust badges -->
+    <div class="trust-grid">
+      <div class="trust-cell"><div class="trust-icon">🔬</div><div class="trust-txt">Dermatologist Tested</div></div>
+      <div class="trust-cell"><div class="trust-icon">🐰</div><div class="trust-txt">Cruelty Free</div></div>
+      <div class="trust-cell"><div class="trust-icon">🌿</div><div class="trust-txt">No Parabens</div></div>
+      <div class="trust-cell"><div class="trust-icon">🔄</div><div class="trust-txt">30-Day Returns</div></div>
+      <div class="trust-cell"><div class="trust-icon">🚚</div><div class="trust-txt">Fast Dispatch</div></div>
+      <div class="trust-cell"><div class="trust-icon">🏭</div><div class="trust-txt">Made in India</div></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════
+     BEST SELLING COMBOS (Bellavita-style swipeable carousel)
+     ══════════════════════════════════════════════════════════ -->
+<div class="section combos-section" style="border-top:1px solid var(--border)">
+  <h2 class="stitle">Best Selling Combos</h2>
+  <p class="ssub">Pair the serum with the rest of your routine and save more than buying separately.</p>
+  <div class="combo-viewport">
+    <button class="combo-arrow prev" onclick="comboScroll(-1)" aria-label="Previous combo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="combo-arrow next" onclick="comboScroll(1)" aria-label="Next combo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+    <div class="combo-track" id="comboTrack">
+
+      <!-- Combo 1: Serum + Cleanser -->
+      <div class="combo-card">
+        <div class="combo-badge-row">
+          <span class="combo-tag">🛍️ Brightening Duo</span>
+          <span class="combo-save-badge">Save ₹850</span>
+        </div>
+        <div class="combo-products">
+          <div class="combo-product-row">
+            <div class="combo-pimg"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=120" alt="Advanced Brightening Face Serum"></div>
+            <div>
+              <div class="combo-pname">Advanced Brightening Serum</div>
+              <div class="combo-psub">100ml · Illuminyl™ 388</div>
+            </div>
+            <div class="combo-pprice"><span class="now">₹399</span><span class="was">₹999</span></div>
+          </div>
+          <div class="combo-product-row">
+            <div class="combo-pimg"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/AntiAcneCleanserImage2.webp?v=1781777336&width=120" alt="Anti Acne Cleanser"></div>
+            <div>
+              <div class="combo-pname">Anti-Acne Cleanser</div>
+              <div class="combo-psub">Salicylic Acid · Niacinamide</div>
+            </div>
+            <div class="combo-pprice"><span class="now">₹499</span><span class="was">₹650</span></div>
+          </div>
+        </div>
+        <div class="combo-foot">
+          <div class="combo-total">
+            <span class="combo-total-now">₹799</span><span class="combo-total-was">₹1,649</span>
+            <span class="combo-extra">Extra ₹99 off vs buying separately</span>
+          </div>
+          <button class="combo-atc" onclick="comboAdd(this,'Brightening Duo')">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Combo 2: Serum + Scrub -->
+      <div class="combo-card">
+        <div class="combo-badge-row">
+          <span class="combo-tag">🛍️ Glow &amp; De-Tan</span>
+          <span class="combo-save-badge">Save ₹949</span>
+        </div>
+        <div class="combo-products">
+          <div class="combo-product-row">
+            <div class="combo-pimg"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=120" alt="Advanced Brightening Face Serum"></div>
+            <div>
+              <div class="combo-pname">Advanced Brightening Serum</div>
+              <div class="combo-psub">100ml · Illuminyl™ 388</div>
+            </div>
+            <div class="combo-pprice"><span class="now">₹399</span><span class="was">₹999</span></div>
+          </div>
+          <div class="combo-product-row">
+            <div class="combo-pimg"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_jjpmdujjpmdujjpm.webp?v=1781787026&width=120" alt="De-Tan Face Scrub"></div>
+            <div>
+              <div class="combo-pname">Hydrating De-Tan Scrub</div>
+              <div class="combo-psub">Alpha Arbutin · Cybright G</div>
+            </div>
+            <div class="combo-pprice"><span class="now">₹799</span><span class="was">₹999</span></div>
+          </div>
+        </div>
+        <div class="combo-foot">
+          <div class="combo-total">
+            <span class="combo-total-now">₹1,049</span><span class="combo-total-was">₹1,998</span>
+            <span class="combo-extra">Extra ₹149 off vs buying separately</span>
+          </div>
+          <button class="combo-atc" onclick="comboAdd(this,'Glow &amp; De-Tan')">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Combo 3: Full routine, all three -->
+      <div class="combo-card">
+        <div class="combo-badge-row">
+          <span class="combo-tag">🛍️ Complete Ritual</span>
+          <span class="combo-save-badge">Save ₹1,149</span>
+        </div>
+        <div class="combo-products">
+          <div class="combo-product-row">
+            <div class="combo-pimg"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/AntiAcneCleanserImage2.webp?v=1781777336&width=120" alt="Anti Acne Cleanser"></div>
+            <div>
+              <div class="combo-pname">Anti-Acne Cleanser</div>
+              <div class="combo-psub">Salicylic Acid · Niacinamide</div>
+            </div>
+            <div class="combo-pprice"><span class="now">₹499</span><span class="was">₹650</span></div>
+          </div>
+          <div class="combo-product-row">
+            <div class="combo-pimg"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=120" alt="Advanced Brightening Face Serum"></div>
+            <div>
+              <div class="combo-pname">Advanced Brightening Serum</div>
+              <div class="combo-psub">100ml · Illuminyl™ 388</div>
+            </div>
+            <div class="combo-pprice"><span class="now">₹399</span><span class="was">₹999</span></div>
+          </div>
+          <div class="combo-product-row">
+            <div class="combo-pimg"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_jjpmdujjpmdujjpm.webp?v=1781787026&width=120" alt="De-Tan Face Scrub"></div>
+            <div>
+              <div class="combo-pname">Hydrating De-Tan Scrub</div>
+              <div class="combo-psub">Alpha Arbutin · Cybright G</div>
+            </div>
+            <div class="combo-pprice"><span class="now">₹799</span><span class="was">₹999</span></div>
+          </div>
+        </div>
+        <div class="combo-foot">
+          <div class="combo-total">
+            <span class="combo-total-now">₹1,499</span><span class="combo-total-was">₹2,648</span>
+            <span class="combo-extra">Extra ₹198 off vs buying separately</span>
+          </div>
+          <button class="combo-atc" onclick="comboAdd(this,'Complete Ritual')">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="combo-dots" id="comboDots"></div>
+</div>
+
+<!-- ══════════════ TABS ══════════════ -->
+<div class="tabs-wrap" style="border-top:1px solid var(--border);margin-top:40px">
+  <div class="tabs-bar">
+    <button class="tab-btn on" onclick="tab(this,'t-clinical')">Ingredient Clinical Studies</button>
+    <button class="tab-btn" onclick="tab(this,'t-unique')">What Makes It Unique</button>
+    <button class="tab-btn" onclick="tab(this,'t-love')">What You'll Love</button>
+  </div>
+</div>
+<div class="tab-body">
+
+  <!-- TAB 1 -->
+  <div class="tab-panel on" id="t-clinical">
+    <div class="clinical-hero">
+      <div class="clinical-text">
+        <h3>Clinically proven improvement in as little as 2 weeks</h3>
+        <p>Every active in this formula has been tested in independent clinical trials. Illuminyl™ 388 — derived from Green Tea EGCG and ECOCERT certified — works on multiple pigmentation pathways simultaneously, not just surface-level brightening.</p>
+        <ul class="clinical-bullets">
+          <li>Visible radiance improvement observed in as little as 2 weeks</li>
+          <li>Helps to reduce pigmentation appearance by up to 39%</li>
+          <li>Works 1.4x better than Kojic Acid</li>
+          <li>Up to 3.5x better glow and radiance than Vitamin C</li>
+          <li>Supports inflammation-prone and pigmentation-prone skin</li>
+          <li>Tested across multiple skin tones for broader compatibility</li>
+        </ul>
+        <p style="font-size:11px;color:var(--ink3);margin-top:14px">*Based on ingredient manufacturer studies.</p>
+      </div>
+      <div class="clinical-stats">
+        <div class="stat-card">
+          <div class="stat-num">39%</div>
+          <div class="stat-label">Reduction in pigmentation appearance</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">2 wks</div>
+          <div class="stat-label">To visible radiance improvement</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">1.4×</div>
+          <div class="stat-label">More effective than Kojic Acid</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">3.5×</div>
+          <div class="stat-label">Better glow than Vitamin C</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-bottom:4px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink3)">Ingredient Studies Proof</div>
+    <p style="font-size:12.5px;color:var(--ink3);margin-bottom:16px">Tap any chart to zoom in. Swipe to browse on mobile.</p>
+    <div class="chart-grid" id="chartGrid"></div>
+    <div class="chart-carousel" id="chartCarousel"></div>
+    <div class="chart-track-dots" id="chartTrackDots"></div>
+    <p class="chart-source-note">*All data based on ingredient manufacturer-conducted clinical studies. Individual results may vary.</p>
+
+    <div class="science-img">
+      <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_nqx4vynqx4vynqx4.png?v=1780647576" alt="The science behind DaMembrane Brightening Serum">
+    </div>
+  </div>
+
+  <!-- TAB 2 -->
+  <div class="tab-panel" id="t-unique">
+    <p class="unique-intro">A multi-pathway brightening system — not just another brightening serum. Here's what separates DaMembrane from the rest.</p>
+    <div class="unique-grid">
+      <div class="unique-card">
+        <div class="unique-icon">🔀</div>
+        <div class="unique-title">Multi-Pathway Brightening</div>
+        <div class="unique-desc">Illuminyl™ 388 works on multiple pigmentation pathways simultaneously — not just surface-level brightening. Clinically shown to improve radiance in 14 days.</div>
+      </div>
+      <div class="unique-card">
+        <div class="unique-icon">🌿</div>
+        <div class="unique-title">ECOCERT Certified Active</div>
+        <div class="unique-desc">Illuminyl™ 388 is developed by Givaudan Active Beauty and certified by ECOCERT/COSMOS — science-backed, clean, and sustainably sourced from Green Tea EGCG.</div>
+      </div>
+      <div class="unique-card">
+        <div class="unique-icon">🤝</div>
+        <div class="unique-title">Beginner-Friendly Actives</div>
+        <div class="unique-desc">No harsh exfoliants. 4% Niacinamide and Dipotassium Glycyrrhizinate are gentle enough for sensitive skin while delivering consistent, visible results.</div>
+      </div>
+      <div class="unique-card">
+        <div class="unique-icon">⚡</div>
+        <div class="unique-title">Fast-Absorbing Texture</div>
+        <div class="unique-desc">Lightweight, non-sticky formula prepared for comfortable daily layering — morning and night. Works under moisturiser and SPF without pilling.</div>
+      </div>
+      <div class="unique-card">
+        <div class="unique-icon">🛡️</div>
+        <div class="unique-title">Barrier-Conscious Formula</div>
+        <div class="unique-desc">Panthenol, Allantoin, and Betaine maintain hydration and support the skin barrier throughout the brightening process — no compromise.</div>
+      </div>
+      <div class="unique-card">
+        <div class="unique-icon">📊</div>
+        <div class="unique-title">Results Over Hype</div>
+        <div class="unique-desc">Every ingredient is chosen for a specific, evidence-backed job. No decorative actives. No "fairy-dust" amounts at 0.001%. Full-disclosure formulation.</div>
+      </div>
+    </div>
+    <div class="unique-img">
+      <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_2_764f1d9e-ea8a-493e-9b39-87fd0af06f5a.webp?v=1781770633&width=1200" alt="The science behind DaMembrane serum">
+    </div>
+  </div>
+
+  <!-- TAB 3 -->
+  <div class="tab-panel" id="t-love">
+    <div class="love-img">
+      <img src="https://cdn.shopify.com/s/files/1/0925/4564/6963/files/What_You_ll_Love_Brightening_Face_Serum_Page.png?v=1781178467" alt="What you'll love about DaMembrane brightening serum">
+    </div>
+    <div class="love-grid">
+      <div class="love-item"><div class="love-check">✓</div><p><b>Visible Glow Support</b> — lightweight formula leaves skin with a natural, non-greasy radiance immediately on application.</p></div>
+      <div class="love-item"><div class="love-check">✓</div><p><b>Targets Dark Spots &amp; Uneven Tone</b> — Illuminyl™ 388 targets melanin pathways directly, working faster than conventional Vitamin C.</p></div>
+      <div class="love-item"><div class="love-check">✓</div><p><b>Lightweight Yet Hydrating</b> — Betaine, Panthenol, and Allantoin lock in moisture without heaviness. Skin stays plump all day.</p></div>
+      <div class="love-item"><div class="love-check">✓</div><p><b>AM &amp; PM Friendly</b> — gentle enough for twice-daily use. Works seamlessly under SPF in mornings and moisturiser at night.</p></div>
+      <div class="love-item"><div class="love-check">✓</div><p><b>Calms Redness</b> — Dipotassium Glycyrrhizinate derived from licorice soothes inflammation and supports irritation-prone skin.</p></div>
+      <div class="love-item"><div class="love-check">✓</div><p><b>Clean &amp; Vegan</b> — free from parabens, harsh chemicals, and animal testing. ECOCERT certified actives. Kind to you and the planet.</p></div>
+      <div class="love-item"><div class="love-check">✓</div><p><b>Supports Sensitive &amp; Barrier-Damaged Skin</b> — barrier-support ingredients maintain skin comfort during regular use.</p></div>
+      <div class="love-item"><div class="love-check">✓</div><p><b>Suitable for All Skin Types</b> — tested across sensitive, oily, combination, normal, and dry skin — and multiple Indian skin tones.</p></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ══════════════ KEY INGREDIENTS ══════════════ -->
+<div class="section tinted" id="ingredients" style="background:var(--brand-xlight)">
+  <h2 class="stitle">Key Ingredients</h2>
+  <p class="ssub">Every active chosen for a specific, evidence-backed job. Nothing decorative.</p>
+  <div class="ingr-slider">
+    <div class="ingr-card">
+      <div class="ingr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/ChatGPT_Image_Jun_5_2026_04_24_15_PM_1.png?v=1780656893&width=240" alt="Illuminyl 388"></div>
+      <div class="ingr-name">Illuminyl™ 388</div>
+      <div class="ingr-desc">Advanced brightening active from Green Tea EGCG. Visibly improves pigmentation, dullness, and uneven skin tone.</div>
+    </div>
+    <div class="ingr-card">
+      <div class="ingr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/ChatGPT_Image_Jun_5_2026_04_29_57_PM.png?v=1780657240&width=240" alt="Niacinamide"></div>
+      <div class="ingr-name">Niacinamide 4%</div>
+      <div class="ingr-desc">Strengthens the skin barrier, balances oil production, improves texture, and keeps skin smooth and healthy.</div>
+    </div>
+    <div class="ingr-card">
+      <div class="ingr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_eo9zpyeo9zpyeo9z.png?v=1780657933&width=240" alt="Dipotassium Glycyrrhizinate"></div>
+      <div class="ingr-name">Dipotassium Glycyrrhizinate</div>
+      <div class="ingr-desc">Licorice-derived soothing active with anti-inflammatory and skin-comfort benefits. Calms redness.</div>
+    </div>
+    <div class="ingr-card">
+      <div class="ingr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/ChatGPT_Image_Jun_5_2026_04_36_54_PM.png?v=1780657627&width=240" alt="D-Panthenol"></div>
+      <div class="ingr-name">D-Panthenol (Vitamin B5)</div>
+      <div class="ingr-desc">Barrier-support ingredient that helps maintain skin hydration and soothes dryness or irritation.</div>
+    </div>
+    <div class="ingr-card">
+      <div class="ingr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/ChatGPT_Image_Jun_5_2026_04_54_50_PM.png?v=1780658777&width=240" alt="Allantoin"></div>
+      <div class="ingr-name">Allantoin</div>
+      <div class="ingr-desc">Improves skin comfort, hydration, and smoothness while reducing sensitivity and calming reactive skin.</div>
+    </div>
+    <div class="ingr-card">
+      <div class="ingr-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Betaine.png?v=1780659189&width=240" alt="Betaine"></div>
+      <div class="ingr-name">Betaine</div>
+      <div class="ingr-desc">Hydration-support ingredient that helps maintain skin moisture balance throughout the day.</div>
+    </div>
+  </div>
+
+  <button class="all-ingr-toggle" id="ingrToggle" onclick="toggleIngr()">
+    See Full Ingredients
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="ingr-full" id="ingrFull">
+    Water (Aqua), <b>Epigallocatechin Gallatyl Glucoside (Illuminyl™ 388)</b>, <b>Niacinamide (4%, Vitamin B3)</b>, <b>Dipotassium Glycyrrhizinate</b>, <b>D-Panthenol (Pro Vitamin B5)</b>, 1,3-Propanediol, Trimethylglycine (Betaine), <b>Allantoin</b>, Phenoxyethanol, Ethylhexylglycerin.
+  </div>
+  <div class="cta-jump-wrap"><a href="#buy-box" class="cta-jump">Shop Now</a></div>
+</div>
+
+<!-- ══════════════ PRODUCT BENEFITS ══════════════ -->
+<div class="section">
+  <h2 class="stitle">Product Benefits</h2>
+  <p class="ssub">What this serum does for your skin, in plain English.</p>
+  <div class="benefits-grid">
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Helps to reduce pigmentation &amp; dark spots</div></div>
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Hydrates the skin without heaviness</div></div>
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Supports brighter, more even-looking skin</div></div>
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Supports skin barrier health</div></div>
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Helps to improve post-acne marks</div></div>
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Lightweight, fast-absorbing texture</div></div>
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Helps to reduce dullness</div></div>
+    <div class="benefit-item"><div class="b-icon">✦</div><div class="b-text">Suitable for daily use — AM &amp; PM</div></div>
+  </div>
+</div>
+
+<!-- ══════════════ HOW IT WORKS ══════════════ -->
+<div class="section" id="how-it-works" style="background:var(--warm)">
+  <h2 class="stitle">How It Works</h2>
+  <p class="ssub">The multi-pathway brightening system — explained simply.</p>
+  <div class="how-grid">
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="step-n">01</div>
+        <div class="step-c">
+          <h4>Illuminyl™ 388 targets multiple pigmentation pathways</h4>
+          <p>Unlike conventional actives that work at only one level, Illuminyl™ 388 is an advanced ECOCERT/COSMOS certified ingredient that works on multiple pigmentation levels simultaneously — clinically shown to improve radiance and uneven tone within 2 weeks. 1.4× more effective than Kojic Acid.</p>
+        </div>
+      </div>
+      <div class="how-step">
+        <div class="step-n">02</div>
+        <div class="step-c">
+          <h4>4% Niacinamide supports barrier &amp; texture</h4>
+          <p>Complements the brightening action by improving skin texture, supporting the barrier, reducing excess oil appearance, and improving the look of post-acne marks — without feeling heavy.</p>
+        </div>
+      </div>
+      <div class="how-step">
+        <div class="step-n">03</div>
+        <div class="step-c">
+          <h4>Dipotassium Glycyrrhizinate calms inflammation</h4>
+          <p>This licorice-derived soothing active supports skin prone to inflammation-triggered pigmentation and redness — making brightening comfortable even for reactive skin types.</p>
+        </div>
+      </div>
+      <div class="how-step">
+        <div class="step-n">04</div>
+        <div class="step-c">
+          <h4>Panthenol, Allantoin &amp; Betaine lock in hydration</h4>
+          <p>These hydration-support ingredients maintain skin comfort throughout the brightening process — making this formula suitable for daily use without compromising the skin barrier.</p>
+        </div>
+      </div>
+    </div>
+    <div class="how-sidebar">
+      <div style="font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--brand-deep);margin-bottom:8px">Mechanism at a glance</div>
+      <div class="mech-card">
+        <div class="mech-title">🎯 Multi-Level Targeting</div>
+        <div class="mech-desc">Illuminyl™ 388 inhibits multiple enzymatic steps in melanin synthesis — not just tyrosinase alone</div>
+      </div>
+      <div class="mech-card">
+        <div class="mech-title">🛡️ Barrier Protection</div>
+        <div class="mech-desc">Niacinamide + Panthenol strengthen the skin barrier as it brightens — so results are sustainable, not damaging</div>
+      </div>
+      <div class="mech-card">
+        <div class="mech-title">🔥 Anti-Inflammatory Support</div>
+        <div class="mech-desc">Dipotassium Glycyrrhizinate prevents inflammation-driven PIH from recurring after brightening</div>
+      </div>
+      <div class="mech-card">
+        <div class="mech-title">💧 Moisture Lock</div>
+        <div class="mech-desc">Betaine + Allantoin hydrate and smooth simultaneously — no barrier disruption during active use</div>
+      </div>
+    </div>
+  </div>
+  <div class="cta-jump-wrap"><a href="#buy-box" class="cta-jump">Shop Now</a></div>
+</div>
+
+<!-- ══════════════ KEY BENEFITS ══════════════ -->
+<div class="section">
+  <h2 class="stitle">Key Benefits</h2>
+  <p class="ssub">Six specific, evidence-backed outcomes from consistent use.</p>
+  <div class="keybene-grid">
+    <div class="kb-card">
+      <div class="kb-icon">✨</div>
+      <div class="kb-title">Helps Brighten Dull Skin</div>
+      <div class="kb-desc">Supports a brighter and more even-looking complexion with regular use across skin tones.</div>
+    </div>
+    <div class="kb-card">
+      <div class="kb-icon">🎯</div>
+      <div class="kb-title">Reduces Pigmentation &amp; Post-Acne Marks</div>
+      <div class="kb-desc">Multi-pathway approach targets uneven skin tone and visible dark spots at the source.</div>
+    </div>
+    <div class="kb-card">
+      <div class="kb-icon">🪞</div>
+      <div class="kb-title">Refines Skin Texture</div>
+      <div class="kb-desc">Niacinamide helps improve skin smoothness and visible pore appearance over time.</div>
+    </div>
+    <div class="kb-card">
+      <div class="kb-icon">💧</div>
+      <div class="kb-title">Hydrates &amp; Supports the Barrier</div>
+      <div class="kb-desc">Hydration-support ingredients maintain skin comfort without heaviness or greasiness.</div>
+    </div>
+    <div class="kb-card">
+      <div class="kb-icon">⚡</div>
+      <div class="kb-title">Fast-Absorbing Daily Texture</div>
+      <div class="kb-desc">Lightweight serum texture designed for comfortable daily layering under SPF and moisturiser.</div>
+    </div>
+    <div class="kb-card">
+      <div class="kb-icon">🔄</div>
+      <div class="kb-title">Long-Lasting Hydration</div>
+      <div class="kb-desc">The lightweight formula hydrates throughout the day and leaves a clean, non-sticky finish.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ HOW TO USE ══════════════ -->
+<div class="section tinted">
+  <h2 class="stitle">How to Use</h2>
+  <p class="ssub">Five steps. Every day. The rest is the formula's job.</p>
+  <div class="use-steps">
+    <div class="use-step">
+      <div class="use-num">1</div>
+      <div class="use-icon">🧼</div>
+      <h4>Cleanse</h4>
+      <p>Cleanse and pat dry your face</p>
+    </div>
+    <div class="use-step">
+      <div class="use-num">2</div>
+      <div class="use-icon">💧</div>
+      <h4>Apply Serum</h4>
+      <p>Apply 2–3 drops evenly on face</p>
+    </div>
+    <div class="use-step">
+      <div class="use-num">3</div>
+      <div class="use-icon">🤲</div>
+      <h4>Massage</h4>
+      <p>Gently massage until fully absorbed</p>
+    </div>
+    <div class="use-step">
+      <div class="use-num">4</div>
+      <div class="use-icon">🧴</div>
+      <h4>Moisturise</h4>
+      <p>Follow with your moisturiser</p>
+    </div>
+    <div class="use-step">
+      <div class="use-num">5</div>
+      <div class="use-icon">☀️</div>
+      <h4>SPF (AM only)</h4>
+      <p>Always use sunscreen during daytime</p>
+    </div>
+  </div>
+  <div class="use-note">☀️ <b>Important:</b> Sunscreen is non-negotiable while using any brightening active. It protects the fresh skin and prevents further pigmentation. Skip it and you may undo your results.</div>
+</div>
+
+<!-- ══════════════ DA MEMBRANE CODE ══════════════ -->
+<div class="section dark" style="max-width:100%;padding:60px 0">
+  <div style="max-width:1200px;margin:0 auto;padding:0 40px">
+    <h2 class="stitle">The DaMembrane Code</h2>
+    <p class="ssub">Da Membrane believes in "Results Over Hype". Every formulation is tested, refined, and improved in our in-house R&D lab.</p>
+    <div class="code-img">
+      <img src="https://cdn.shopify.com/s/files/1/0925/4564/6963/files/membrane-code.png?v=1781155120" alt="The DaMembrane Code">
+    </div>
+    <div class="code-pillars">
+      <div class="pillar">
+        <div class="pillar-icon">📊</div>
+        <div class="pillar-title">Evidence Only</div>
+        <div class="pillar-desc">Every ingredient has peer-reviewed clinical evidence. No trend-chasing without data.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🔬</div>
+        <div class="pillar-title">Active Concentrations</div>
+        <div class="pillar-desc">We list exact percentages. If it's at 0.001%, we don't pretend it's doing anything.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🛡️</div>
+        <div class="pillar-title">Skin-First Safety</div>
+        <div class="pillar-desc">Dermatologist reviewed and consumer trialled on Indian skin tones before anything ships.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🌏</div>
+        <div class="pillar-title">India-Formulated</div>
+        <div class="pillar-desc">Built for Indian skin, Indian climate — not adapted from Western formulas and relabelled.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ COMPLETE YOUR ROUTINE ══════════════ -->
+<div class="section">
+  <h2 class="stitle">Complete Your Skincare Routine</h2>
+  <p class="ssub">Products designed to work together — each doing a specific job in the sequence.</p>
+  <div class="routine-grid-3">
+    <div>
+      <div class="routine-step-lbl">Step 1 · Cleanse</div>
+      <div class="routine-card">
+        <div class="routine-card-photo"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/AntiAcneCleanserImage2.webp?v=1781777336&width=300" alt="Anti-Acne Cleanser"></div>
+        <div class="routine-card-name">Anti-Acne Cleanser</div>
+        <div class="routine-card-sub">Salicylic Acid · Niacinamide</div>
+        <div class="routine-price">₹499</div>
+        <button class="btn-r" onclick="qrAdd(this)">Add to Cart</button>
+      </div>
+    </div>
+    <div>
+      <div class="routine-step-lbl">Step 2 · Treat · You are here</div>
+      <div class="routine-card current">
+        <div class="routine-card-photo"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=300" alt="Advanced Brightening Serum"></div>
+        <div class="routine-card-name">Advanced Brightening Serum</div>
+        <div class="routine-card-sub">Illuminyl™ 388 · 4% Niacinamide</div>
+        <div class="routine-price">₹399</div>
+        <button class="btn-r" disabled>In Cart ✓</button>
+      </div>
+    </div>
+    <div>
+      <div class="routine-step-lbl">Step 3 · Exfoliate, 2×/week</div>
+      <div class="routine-card">
+        <div class="routine-card-photo"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_jjpmdujjpmdujjpm.webp?v=1781787026&width=300" alt="De-Tan Face Scrub"></div>
+        <div class="routine-card-name">Hydrating De-Tan Scrub</div>
+        <div class="routine-card-sub">Alpha Arbutin · Cybright G</div>
+        <div class="routine-price">₹799</div>
+        <button class="btn-r" onclick="qrAdd(this)">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ YOU MAY ALSO LIKE ══════════════ -->
+<div class="section" style="background:var(--warm)">
+  <h2 class="stitle">You May Also Like</h2>
+  <p class="ssub">More from DaMembrane — same commitment to clinical actives and full-disclosure formulation.</p>
+  <div class="products-grid">
+    <div class="prod-card">
+      <div class="prod-img-wrap">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/AntiAcneCleanserImage2.webp?v=1781777336&width=416" alt="Anti-Acne Cleanser">
+        <div class="prod-badge">NEW</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-tag">Cleansers</div>
+        <div class="prod-name">DaMembrane Anti-Acne Cleanser with Niacinamide &amp; Salicylic Acid</div>
+        <div class="prod-rating"><span class="stars">★★★★★</span> 4.7 (63)</div>
+        <div class="prod-price-row"><span class="now">₹499</span><span class="was">₹650</span><span class="off">23% off</span></div>
+      </div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-img-wrap">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_jjpmdujjpmdujjpm.webp?v=1781787026&width=416" alt="De-Tan Face Scrub">
+        <div class="prod-badge">NEW</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-tag">Exfoliants</div>
+        <div class="prod-name">Hydrating De-Tan Face Scrub with 2% Niacinamide &amp; 1% Alpha Arbutin</div>
+        <div class="prod-rating"><span class="stars">★★★★★</span> 4.8 (81)</div>
+        <div class="prod-price-row"><span class="now">₹799</span><span class="was">₹999</span><span class="off">20% off</span></div>
+      </div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-img-wrap">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_yvwk8ayvwk8ayvwk.png?v=1780637645&width=416" alt="Product">
+        <div class="prod-badge">3× Glow</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-tag">Body Care</div>
+        <div class="prod-name">Spanish Squalane &amp; Niacinamide Glow Body Lotion 48H Moisturisation</div>
+        <div class="prod-rating"><span class="stars">★★★★★</span> 4.9 (114)</div>
+        <div class="prod-price-row"><span class="now">₹400</span><span class="was">₹499</span><span class="off">20% off</span></div>
+      </div>
+    </div>
+    <div class="prod-card">
+      <div class="prod-img-wrap">
+        <img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Gemini_Generated_Image_5nr7y75nr7y75nr7.png?v=1780637788&width=416" alt="Product">
+        <div class="prod-badge">NEW</div>
+      </div>
+      <div class="prod-body">
+        <div class="prod-tag">Hair Care</div>
+        <div class="prod-name">Spanish Rosemary &amp; Biotin Anti-Hairfall Shampoo</div>
+        <div class="prod-rating"><span class="stars">★★★★★</span> 4.6 (57)</div>
+        <div class="prod-price-row"><span class="now">₹699</span><span class="was">₹899</span><span class="off">22% off</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ REVIEWS ══════════════ -->
+<div class="section" id="reviews">
+  <h2 class="stitle">What People Are Saying</h2>
+  <div class="reviews-top">
+    <div class="score">
+      <div class="score-big">4.8</div>
+      <div class="score-stars">★★★★★</div>
+      <div class="score-count">180 reviews</div>
+    </div>
+    <div class="bars">
+      <div class="bar-row"><div class="bar-lbl">5 ★</div><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div><div class="bar-cnt">153</div></div>
+      <div class="bar-row"><div class="bar-lbl">4 ★</div><div class="bar-track"><div class="bar-fill" style="width:9%"></div></div><div class="bar-cnt">16</div></div>
+      <div class="bar-row"><div class="bar-lbl">3 ★</div><div class="bar-track"><div class="bar-fill" style="width:4%"></div></div><div class="bar-cnt">7</div></div>
+      <div class="bar-row"><div class="bar-lbl">2 ★</div><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><div class="bar-cnt">3</div></div>
+      <div class="bar-row"><div class="bar-lbl">1 ★</div><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><div class="bar-cnt">1</div></div>
+    </div>
+  </div>
+  <div class="reviews-grid">
+    <div class="rev-card">
+      <div class="rev-stars">★★★★★</div>
+      <div class="rev-title">Pigmentation visibly lighter in 3 weeks</div>
+      <div class="rev-text">I've been using this every morning and night for 3 weeks and the dark spots from my old acne are noticeably lighter. The texture is amazing — absorbs so fast you barely know it's there.</div>
+      <div class="rev-footer"><div class="rev-avatar">SK</div><div><div class="rev-name">Shreya K., Bengaluru</div><div class="rev-verified">✓ Verified Purchase</div></div></div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-stars">★★★★★</div>
+      <div class="rev-title">Finally something that doesn't irritate my skin</div>
+      <div class="rev-text">I have sensitive, reactive skin that breaks out from most actives. This is genuinely gentle — no tingling, no redness. My skin tone is already more even after a month.</div>
+      <div class="rev-footer"><div class="rev-avatar">AM</div><div><div class="rev-name">Arya M., Delhi</div><div class="rev-verified">✓ Verified Purchase</div></div></div>
+    </div>
+    <div class="rev-card">
+      <div class="rev-stars">★★★★☆</div>
+      <div class="rev-title">Great glow, just remember the sunscreen</div>
+      <div class="rev-text">Skin looks so much more radiant — colleagues asked if I changed something. Works seamlessly under SPF. Losing one star only because I wish the pump was a bit easier to control.</div>
+      <div class="rev-footer"><div class="rev-avatar">RV</div><div><div class="rev-name">Riya V., Mumbai</div><div class="rev-verified">✓ Verified Purchase</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ MONEY BACK GUARANTEE ══════════════ -->
+<div class="section tinted" style="text-align:center">
+  <h2 class="stitle" style="text-align:center">Our Glow-Back Guarantee</h2>
+  <p class="ssub" style="margin:0 auto 24px;text-align:center;max-width:600px">We know visible brightening takes consistent use — that's why every order is backed. If you don't see a noticeable improvement in pigmentation or tone within 30 days of daily use, send the bottle back (even if it's empty) for a full refund. No forms, no fine print — just email your order number to our team.</p>
+  <div class="cta-jump-wrap" style="margin-top:0"><a href="#buy-box" class="cta-jump">Shop Risk-Free</a></div>
+</div>
+
+<!-- ══════════════ FAQ ══════════════ -->
+<div class="section" id="faq" style="background:var(--warm)">
+  <h2 class="stitle" style="text-align:center">Frequently Asked Questions</h2>
+  <p class="ssub" style="margin:0 auto 32px;text-align:center;max-width:480px">Straight answers — no marketing fluff.</p>
+  <div class="faq-wrap">
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">Is this Brightening face serum suitable for all skin types? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Yes, the lightweight and non-greasy formula is designed to suit oily, combination, normal, and even sensitive skin types. It has been tested across multiple Indian skin tones.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">Can beginners use this brightening face serum? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Yes, the serum is beginner-friendly and formulated to deliver effective brightening without harsh exfoliants. The 4% Niacinamide and Illuminyl™ 388 are gentle enough for daily use without a tolerance-building phase.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">How long does it take to see visible results? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Visible improvement in radiance and uneven tone may be observed in as little as 2 weeks with consistent daily use. Dark spots and post-acne marks typically show more significant improvement at the 4–6 week mark.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">Is sunscreen necessary while using this serum? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Yes — this is essential, not optional. Sunscreen is highly recommended during daytime to protect the skin and prevent further pigmentation. Skipping SPF while using brightening actives can undo your progress and worsen dark spots.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">Can this serum be layered with other skincare products? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Yes, it can be easily layered with moisturisers and hydrating products as part of your skincare routine. It works seamlessly under SPF in the morning and under a heavier moisturiser at night without pilling.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">Is this serum suitable for sensitive skin? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Yes. The formula is built around gentle, barrier-supporting actives — no harsh acids, no exfoliants. Dipotassium Glycyrrhizinate, Allantoin, and Panthenol actively soothe the skin while it brightens.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">Will the Niacinamide-based face serum feel oily or sticky? <span class="faq-icon">+</span></button>
+      <div class="faq-a">No — the serum has a lightweight, fast-absorbing texture that leaves no stickiness or greasy finish. It's designed for daily layering under SPF and moisturiser.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="faq(this)">Can I use this Niacinamide brightening serum during pregnancy? <span class="faq-icon">+</span></button>
+      <div class="faq-a">Please consult your dermatologist or healthcare provider before using any active skincare product during pregnancy, as individual circumstances vary.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ FINAL CTA (full-stop) ══════════════ -->
+<div class="section dark" style="text-align:center">
+  <h2 class="stitle" style="text-align:center">Your Best Skin Is 2 Weeks Away</h2>
+  <p class="ssub" style="margin:0 auto 28px;text-align:center;max-width:560px">180+ verified customers are already seeing brighter, more even-toned skin. Backed by a 30-day money-back guarantee — there's nothing to lose by trying.</p>
+  <div class="cta-jump-wrap" style="margin-top:0"><a href="#buy-box" class="cta-jump">Shop Now</a></div>
+</div>
+
+<!-- Footer strip -->
+<div class="footer-strip">
+  <div class="fs-item"><span class="fs-icon">🚚</span>Free shipping ₹1000+</div>
+  <div class="fs-item"><span class="fs-icon">🔄</span>30-day returns</div>
+  <div class="fs-item"><span class="fs-icon">📞</span>Support 9am–7pm</div>
+  <div class="fs-item"><span class="fs-icon">🔒</span>Secure checkout</div>
+</div>
+
+<!-- Sticky ATC bar -->
+<div class="sticky" id="stickyBar">
+  <div class="sticky-prod">
+    <div class="sticky-img"><img src="https://mkwcxy-wh.myshopify.com/cdn/shop/files/Advanced_Brightening_Face_Serum_with_Illuminyl_388_and_4_Niacinamide_Image_1.webp?v=1781769442&width=200" alt=""></div>
+    <div>
+      <div class="sticky-name">Advanced Brightening Serum</div>
+      <div class="sticky-price">Rs. 399 · All skin types</div>
+    </div>
+  </div>
+  <button class="sticky-btn">Add to Cart</button>
+</div>
+
+<!-- Clinical chart lightbox -->
+<div class="chart-lightbox" id="chartLightbox">
+  <button class="chart-lightbox-close" onclick="closeLightbox()" aria-label="Close">✕</button>
+  <button class="chart-lightbox-nav prevb" onclick="lightboxNav(-1)" aria-label="Previous chart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="chart-lightbox-nav nextb" onclick="lightboxNav(1)" aria-label="Next chart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+  <div class="chart-lightbox-inner">
+    <div class="chart-lightbox-img" id="lightboxImg"></div>
+    <div class="chart-lightbox-cap">
+      <span id="lightboxCap"></span>
+      <span class="chart-lightbox-count" id="lightboxCount"></span>
+    </div>
+  </div>
+</div>
+
+<script>
+// Gallery
+function setImg(el,src){
+  document.getElementById('mainPhoto').src=src;
+  document.querySelectorAll('.thumb').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+}
+
+// Tabs
+function tab(btn,id){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('on'));
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById(id).classList.add('on');
+}
+
+// FAQ
+function faq(btn){
+  const item=btn.parentElement;
+  const was=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!was)item.classList.add('open');
+}
+
+// Buy-box accordion (Product Details / How It Works / Shipping / FAQ teaser)
+function bbacc(btn){
+  const item=btn.parentElement;
+  const was=item.classList.contains('open');
+  document.querySelectorAll('.bb-acc-item').forEach(i=>i.classList.remove('open'));
+  if(!was)item.classList.add('open');
+}
+
+// Copy code
+function copyCode(btn,code){
+  navigator.clipboard.writeText(code).catch(()=>{});
+  const orig=btn.textContent;
+  btn.textContent='✓ Copied';
+  setTimeout(()=>btn.textContent=orig,1800);
+}
+
+// Ingredients toggle
+function toggleIngr(){
+  const t=document.getElementById('ingrToggle');
+  const f=document.getElementById('ingrFull');
+  const open=t.classList.toggle('open');
+  f.style.display=open?'block':'none';
+}
+
+// Countdown
+(function(){
+  let total=7*3600+29*60+44;
+  setInterval(()=>{
+    if(total<=0)return;
+    total--;
+    const h=Math.floor(total/3600),m=Math.floor((total%3600)/60),s=total%60;
+    document.getElementById('cdh').textContent=String(h).padStart(2,'0');
+    document.getElementById('cdm').textContent=String(m).padStart(2,'0');
+    document.getElementById('cds').textContent=String(s).padStart(2,'0');
+  },1000);
+})();
+
+// Sticky ATC
+const hero=document.querySelector('.hero');
+const bar=document.getElementById('stickyBar');
+window.addEventListener('scroll',()=>{
+  if(hero.getBoundingClientRect().bottom<0)bar.classList.add('show');
+  else bar.classList.remove('show');
+},{passive:true});
+
+// Size buttons
+document.querySelectorAll('.sz').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.sz').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+  });
+});
+
+/* ══════════════════════════════════════════════════════════
+   CLINICAL CHARTS — data + SVG generation
+   Replace the values/labels below with your real numbers, or
+   swap chartSVG(c) output for a plain <img src="..."> once you
+   have the individual chart exports from your design team.
+   ══════════════════════════════════════════════════════════ */
+const CHARTS=[
+  {title:'Pigmentation Reduction',type:'bar',labels:['Wk 2','Wk 4','Wk 6','Wk 8'],values:[14,24,33,39],suffix:'%',highlightLast:true,
+   caption:'Reduction in pigmentation appearance, measured at 2, 4, 6 and 8 weeks of consistent use.'},
+  {title:'vs. Kojic Acid',type:'bar',labels:['Kojic Acid','Illuminyl™ 388'],values:[100,140],suffix:'',highlightLast:true,
+   caption:'Brightening efficacy index — Illuminyl™ 388 measured 1.4× more effective than Kojic Acid.'},
+  {title:'vs. Vitamin C',type:'bar',labels:['Vitamin C','Illuminyl™ 388'],values:[100,350],suffix:'',highlightLast:true,
+   caption:'Glow & radiance index — up to 3.5× better improvement than Vitamin C.'},
+  {title:'Radiance Improvement',type:'line',labels:['Day 0','Day 7','Day 14','Day 21','Day 28'],values:[0,18,34,46,58],suffix:'%',
+   caption:'Visible radiance improvement tracked over 4 weeks of daily use.'},
+  {title:'Skin Tone Uniformity',type:'bar',labels:['Wk 0','Wk 4','Wk 8'],values:[0,5,12],suffix:'%',highlightLast:true,
+   caption:'Improvement in complexion uniformity — 5% by Week 4, 12% by Week 8.'},
+  {title:'Comfort & Barrier Support',type:'bar',labels:['Hydration','Irritation ↓','Barrier Comfort'],values:[24,22,19],suffix:'%',allSame:true,
+   caption:'Supporting hydration, reduced irritation and barrier comfort alongside brightening.'}
+];
+
+function svgBar(c){
+  const W=600,H=380,padL=40,padR=24,padT=50,padB=58;
+  const innerW=W-padL-padR,innerH=H-padT-padB;
+  const max=Math.max(...c.values,1)*1.18;
+  const n=c.values.length,gap=innerW/n,bw=gap*0.46;
+  let bars='';
+  c.values.forEach((v,i)=>{
+    const h=(v/max)*innerH,x=padL+i*gap+(gap-bw)/2,y=H-padB-h;
+    const color=c.allSame?'#3a8a94':(c.highlightLast&&i===n-1?'#3a8a94':'#bcd4d8');
+    bars+=`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="7" fill="${color}"/>`;
+    bars+=`<text x="${(x+bw/2).toFixed(1)}" y="${(y-10).toFixed(1)}" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="16" font-weight="700" fill="#1c464c">${v}${c.suffix}</text>`;
+    bars+=`<text x="${(x+bw/2).toFixed(1)}" y="${H-padB+22}" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="12" fill="#8a9a9c">${c.labels[i]}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    <text x="${padL}" y="28" font-family="DM Serif Display,serif" font-size="17" fill="#1c464c">${c.title}</text>
+    <line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#dbe7e9" stroke-width="1.5"/>
+    ${bars}
+  </svg>`;
+}
+
+function svgLine(c){
+  const W=600,H=380,padL=40,padR=24,padT=50,padB=58;
+  const innerW=W-padL-padR,innerH=H-padT-padB;
+  const max=Math.max(...c.values,1)*1.15;
+  const n=c.values.length,stepX=innerW/(n-1);
+  const pts=c.values.map((v,i)=>[padL+i*stepX,H-padB-(v/max)*innerH]);
+  const poly=pts.map(p=>p.join(',')).join(' ');
+  let dots='',labels='';
+  pts.forEach((p,i)=>{
+    const isLast=i===pts.length-1;
+    dots+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${isLast?6:4}" fill="${isLast?'#3a8a94':'#fff'}" stroke="#3a8a94" stroke-width="2"/>`;
+    if(isLast)dots+=`<text x="${p[0].toFixed(1)}" y="${(p[1]-14).toFixed(1)}" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="15" font-weight="700" fill="#1c464c">${c.values[i]}${c.suffix}</text>`;
+    labels+=`<text x="${p[0].toFixed(1)}" y="${H-padB+22}" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" fill="#8a9a9c">${c.labels[i]}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    <text x="${padL}" y="28" font-family="DM Serif Display,serif" font-size="17" fill="#1c464c">${c.title}</text>
+    <line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#dbe7e9" stroke-width="1.5"/>
+    <polyline points="${poly}" fill="none" stroke="#7fb8bf" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    ${dots}${labels}
+  </svg>`;
+}
+
+function chartSVG(c){return c.type==='line'?svgLine(c):svgBar(c);}
+
+function renderCharts(){
+  const grid=document.getElementById('chartGrid');
+  const carousel=document.getElementById('chartCarousel');
+  CHARTS.forEach((c,i)=>{
+    const card=`<div class="chart-card" onclick="openLightbox(${i})">
+        <div class="chart-card-img">${chartSVG(c)}</div>
+        <div class="chart-zoom-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <div class="chart-card-cap">${c.caption}</div>
+      </div>`;
+    grid.insertAdjacentHTML('beforeend',card);
+    carousel.insertAdjacentHTML('beforeend',card);
+  });
+}
+renderCharts();
+
+/* Lightbox */
+let lbIndex=0;
+function updateLightbox(){
+  const c=CHARTS[lbIndex];
+  document.getElementById('lightboxImg').innerHTML=chartSVG(c);
+  document.getElementById('lightboxCap').textContent=c.caption;
+  document.getElementById('lightboxCount').textContent=(lbIndex+1)+' / '+CHARTS.length;
+}
+function openLightbox(i){
+  lbIndex=i;updateLightbox();
+  document.getElementById('chartLightbox').classList.add('show');
+  document.body.style.overflow='hidden';
+}
+function closeLightbox(){
+  document.getElementById('chartLightbox').classList.remove('show');
+  document.body.style.overflow='';
+}
+function lightboxNav(dir){
+  lbIndex=(lbIndex+dir+CHARTS.length)%CHARTS.length;
+  updateLightbox();
+}
+document.getElementById('chartLightbox').addEventListener('click',e=>{
+  if(e.target.id==='chartLightbox')closeLightbox();
+});
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('chartLightbox').classList.contains('show'))return;
+  if(e.key==='Escape')closeLightbox();
+  if(e.key==='ArrowRight')lightboxNav(1);
+  if(e.key==='ArrowLeft')lightboxNav(-1);
+});
+
+/* ══════════════════════════════════════════════════════════
+   CAROUSEL DOTS — shared by Best Selling Combos + chart carousel
+   ══════════════════════════════════════════════════════════ */
+function setupCarouselDots(trackEl,dotsWrapEl){
+  const cards=[...trackEl.children];
+  if(cards.length<=1){dotsWrapEl.style.display='none';return;}
+  cards.forEach((_,i)=>{
+    const d=document.createElement('button');
+    d.className='combo-dot'+(i===0?' active':'');
+    d.setAttribute('aria-label','Go to item '+(i+1));
+    d.onclick=()=>trackEl.scrollTo({left:cards[i].offsetLeft-trackEl.offsetLeft,behavior:'smooth'});
+    dotsWrapEl.appendChild(d);
+  });
+  let ticking=false;
+  trackEl.addEventListener('scroll',()=>{
+    if(ticking)return;ticking=true;
+    requestAnimationFrame(()=>{
+      let closest=0,closestDist=Infinity;
+      cards.forEach((card,i)=>{
+        const d=Math.abs(card.getBoundingClientRect().left-trackEl.getBoundingClientRect().left);
+        if(d<closestDist){closestDist=d;closest=i;}
+      });
+      [...dotsWrapEl.children].forEach((dot,i)=>dot.classList.toggle('active',i===closest));
+      ticking=false;
+    });
+  },{passive:true});
+}
+setupCarouselDots(document.getElementById('comboTrack'),document.getElementById('comboDots'));
+setupCarouselDots(document.getElementById('chartCarousel'),document.getElementById('chartTrackDots'));
+
+function comboScroll(dir){
+  const track=document.getElementById('comboTrack');
+  const card=track.querySelector('.combo-card');
+  if(!card)return;
+  track.scrollBy({left:dir*(card.offsetWidth+18),behavior:'smooth'});
+}
+
+/* ══════════════════════════════════════════════════════════
+   QUICK ADD — demo only. On Shopify, replace with a real
+   fetch('/cart/add.js', {method:'POST', body: FormData...})
+   call using each product's variant ID. See notes at end of file.
+   ══════════════════════════════════════════════════════════ */
+function comboAdd(btn,name){
+  const orig=btn.textContent;
+  btn.textContent='✓ Added';
+  btn.classList.add('added');
+  setTimeout(()=>{btn.textContent=orig;btn.classList.remove('added');},1800);
+}
+function qrAdd(btn){
+  btn.textContent='✓';
+  btn.classList.add('added');
+  setTimeout(()=>{btn.textContent='+';btn.classList.remove('added');},1500);
+}
+</script>
+</body>
+</html>
